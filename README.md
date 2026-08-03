@@ -1,10 +1,8 @@
-<h1 align="center">Hi 👋, I'm Rujitha G</h1>
+<h1 align="center">Hi Devs, I'm Rujitha</h1>
 <h3 align="center">Computer Science Engineering Student | Java Full Stack Developer | DSA Learner</h3>
-
-
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 -  BE Computer Science Engineering Student
 -  Passionate about Software Development and Problem Solving
@@ -16,7 +14,7 @@
 
 ---
 
-## 🚀 Languages and Tools
+## Languages and Tools
 
 <p align="left">
 
@@ -54,7 +52,7 @@
 
 ---
 
-## 🏆 Coding Profiles
+## Coding Profiles
 
 <p align="left">
 
@@ -69,7 +67,7 @@
 </p>
 
 ---
-## 📈 LeetCode Stats
+## LeetCode Stats
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/Rujitha_G?theme=dark&font=Karma&ext=contest" alt="LeetCode Stats"/>
@@ -77,9 +75,9 @@
 
 ---
 
-## 🌟 Featured Projects
+## Featured Projects
 
-## 🔗 Credencify
+## Credencify
 
 A Blockchain-Based Skill Credential Verification System that enables secure issuance and verification of academic and professional certificates(Project in-progress).
 
@@ -142,7 +140,7 @@ A Java console application that simulates a food ordering platform with user, re
 **Tech Stack:** Java • OOP • Collections • File Handling
 
 ---
-## ⚖️ BMI Calculator
+## BMI Calculator
 
 A responsive Body Mass Index (BMI) Calculator built with React and Redux that calculates BMI based on user height and weight while providing personalized health categories.
 
