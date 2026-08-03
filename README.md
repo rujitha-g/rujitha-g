@@ -1,6 +1,6 @@
 <h1 align="center">Hi Devs, I'm Rujitha</h1>
 <h3 align="center">Computer Science Engineering Student | Java Full Stack Developer | DSA Learner</h3>
----
+
 
 ## About Me
 
