@@ -1,9 +1,6 @@
 <h1 align="center">Hi 👋, I'm Rujitha G</h1>
 <h3 align="center">Computer Science Engineering Student | Java Full Stack Developer | DSA Learner</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
 
 ---
 
@@ -157,30 +154,6 @@ A responsive Body Mass Index (BMI) Calculator built with React and Redux that ca
 **Tech Stack:** React • Redux • JavaScript • HTML5 • CSS3
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rujitha-g&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rujitha-g&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rujitha-g&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/rujitha-g/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</p>
-
----
-
 ## 📈 Currently Learning
 
 - Spring Boot Microservices
@@ -193,10 +166,10 @@ A responsive Body Mass Index (BMI) Calculator built with React and Redux that ca
 
 ## 🎯 Goals
 
-- ✅ Become a Full Stack Java Developer
-- ✅ Master Data Structures & Algorithms
-- ✅ Contribute to Open Source
-- ✅ Build impactful software products
+- Become a Full Stack Java Developer
+- Master Data Structures & Algorithms
+- Contribute to Open Source
+- Build impactful software products
 
 ---
 
@@ -214,4 +187,4 @@ A responsive Body Mass Index (BMI) Calculator built with React and Redux that ca
 
 ---
 
-⭐ *"Code. Learn. Build. Repeat."*
+⭐ *Code. Learn. Build. Repeat.* ⭐ 
