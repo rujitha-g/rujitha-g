@@ -13,7 +13,8 @@
 
 
 ---
-
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=rujitha-g&theme=0)](https://git-wrapped.com/profiles/rujitha-g)
+---
 ## Languages and Tools
 
 <p align="left">
